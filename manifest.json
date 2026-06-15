@@ -1,0 +1,28 @@
+{
+  "name": "Matter and IR based smart home",
+  "version": "1.0.0",
+  "home_assistant_domain": "",
+  "builds": [
+    {
+      "chipFamily": "ESP32-C6",
+      "parts": [
+        {
+          "path": "firmware/matter-final-code.ino.bootloader.bin",
+          "offset": "0x0"
+        },
+        {
+          "path": "firmware/matter-final-code.ino.partitions.bin",
+          "offset": "0x8000"
+        },
+        {
+          "path": "firmware/boot_app0.bin",
+          "offset": "0xe000"
+        },
+        {
+          "path": "firmware/matter-final-code.ino.bin",
+          "offset": "0x10000"
+        }
+      ]
+    }
+  ]
+}

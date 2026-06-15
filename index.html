@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Matter and IR Smart Home Flasher</title>
+
+<script
+type="module"
+src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#0f172a;
+--card:#1e293b;
+--card2:#111827;
+--text:#f8fafc;
+--muted:#94a3b8;
+--primary:#2563eb;
+--primary2:#3b82f6;
+--border:#334155;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:linear-gradient(180deg,#0f172a,#111827);
+color:var(--text);
+line-height:1.6;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+.hero{
+text-align:center;
+padding:50px 20px;
+}
+
+.hero h1{
+font-size:2.8rem;
+margin-bottom:12px;
+font-weight:700;
+}
+
+.hero p{
+color:var(--muted);
+font-size:1.1rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+padding:24px;
+box-shadow:0 8px 24px rgba(0,0,0,.15);
+}
+
+.card h2{
+margin-bottom:15px;
+font-size:1.2rem;
+}
+
+.card ul{
+padding-left:18px;
+}
+
+.card li{
+margin-bottom:8px;
+}
+
+.install-section{
+text-align:center;
+padding:40px 0;
+}
+
+.note{
+background:#7f1d1d;
+border:1px solid #991b1b;
+padding:16px;
+border-radius:12px;
+margin-top:20px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:var(--muted);
+}
+
+a.btn{
+display:inline-block;
+padding:12px 24px;
+border-radius:10px;
+background:linear-gradient(135deg,#2563eb,#3b82f6);
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.2s;
+}
+
+a.btn:hover{
+transform:translateY(-2px);
+}
+
+esp-web-install-button::part(button){
+background:linear-gradient(135deg,#2563eb,#3b82f6);
+border:none;
+color:white;
+padding:14px 26px;
+border-radius:12px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+box-shadow:0 6px 18px rgba(37,99,235,.25);
+transition:.2s;
+}
+
+esp-web-install-button::part(button):hover{
+transform:translateY(-2px);
+}
+
+esp-web-install-button::part(button):active{
+transform:translateY(0px);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<section class="hero">
+
+<h1>Matter & IR Smart Home</h1>
+
+<p>
+Browser Based Firmware Installer
+for XIAO ESP32-C6
+</p>
+
+</section>
+
+<section class="install-section">
+
+<h2>Flash Firmware</h2>
+
+<br>
+
+<esp-web-install-button manifest="manifest.json">
+</esp-web-install-button>
+
+<p style="margin-top:15px;color:#94a3b8;">
+Chrome or Edge required
+</p>
+
+</section>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>Supported Hardware</h2>
+
+<ul>
+<li>XIAO ESP32-C6</li>
+<li>ESP32-C6 Chip Family</li>
+<li>USB Data Cable Required</li>
+<li>Windows / Linux / macOS</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Installation Steps</h2>
+
+<ul>
+<li>Connect ESP32-C6 using USB</li>
+<li>Click Flash Firmware</li>
+<li>Select Serial Port</li>
+<li>Install Firmware</li>
+<li>Wait for completion</li>
+<li>Reboot device</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Tutorial</h2>
+
+<p>
+Watch complete setup guide.
+</p>
+
+<br>
+
+<a href="https://youtube.com"
+target="_blank"
+class="btn">
+Watch Tutorial
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>Troubleshooting</h2>
+
+<ul>
+<li>Use Chrome or Edge</li>
+<li>Use USB data cable</li>
+<li>Install USB drivers</li>
+<li>Try another USB port</li>
+<li>Close Serial Monitor</li>
+<li>Enter bootloader manually</li>
+</ul>
+
+</div>
+
+</div>
+
+<div class="note">
+
+<b>Warning:</b>
+
+Do not disconnect the board while firmware is being flashed.
+
+</div>
+
+<footer>
+
+Matter and IR Smart Home<br>
+Created by Aman Kumar
+
+</footer>
+
+</div>
+
+</body>
+</html>
